@@ -13,3 +13,7 @@
 ‏المسار اللي هنشتغل فيه تحت ده:
 
 `~/devops/chapter1/week1`
+
+‏الشرح الكامل على القناة:
+
+https://www.youtube.com/@DevOpsEasyWithSaif
