@@ -1,6 +1,6 @@
 {
   "title": "⁧الدرس 2: الـ ⁦Users⁩ والـ ⁦Groups⁩ والـ ⁦Permissions⁩ في ⁦Linux⁩⁩",
-  "description": "⁧⁦user⁩ في الـ ⁦team⁩ وفولدر ⁦2770⁩ وبرضه مش قادر يكتب: هتبني الموقف بنفسك، وتفهم غلطة الـ ⁦umask 022⁩، وتصلحها. الدرس 2 من كورس ⁦DevOps Easy with Saif⁩⁩",
+  "description": "⁧الفولدر عليه صلاحيات ⁦2770⁩ والـ ⁦user⁩ في الـ ⁦group⁩، وبرضه مش قادر يكتب: هتبني الموقف بإيدك، وتفهم غلطة الـ ⁦umask 022⁩، وتصلحها. الدرس 2 من كورس ⁦DevOps Easy with Saif⁩⁩",
   "details": {
     "intro": {
       "text": "intro.md"
