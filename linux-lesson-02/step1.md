@@ -1,16 +1,16 @@
-# ‏الخطوة 1: اعمل الـ ⁦users⁩ والـ ⁦group⁩
+# الخطوة 1: اعمل الـ ⁧users⁩ والـ ⁧group⁩
 
-‏اعمل ⁦group⁩ اسمه ⁦`team`⁩:
+اعمل جروب اسمه ⁧team⁩:
 
 `groupadd team`{{exec}}
 
-‏اعمل ⁦user⁩ ⁦`dev1`⁩ و ⁦user⁩ ⁦`dev2`⁩، وكل واحد معاه ⁦home⁩ و⁦shell⁩:
+اعمل حسابين، ⁧dev1⁩ و ⁧dev2⁩، وكل واحد معاه ⁧home⁩ و ⁧shell⁩:
 
 `useradd -m -s /bin/bash dev1`{{exec}}
 
 `useradd -m -s /bin/bash dev2`{{exec}}
 
-‏حط الاتنين في الـ ⁦`team`⁩ (الـ ⁦`-aG`⁩ بتضيف من غير ما تمسح الـ ⁦groups⁩ القديمة):
+حط الاتنين في الـ ⁧team⁩. الخيار ⁧-aG⁩ بيضيف من غير ما يمسح الجروبات القديمة:
 
 `usermod -aG team dev1`{{exec}}
 
@@ -22,4 +22,4 @@
 
 `id dev2`{{exec}}
 
-‏دوس **⁦Check⁩**.
+دوس زرار التأكيد: **⁧Check⁩**
