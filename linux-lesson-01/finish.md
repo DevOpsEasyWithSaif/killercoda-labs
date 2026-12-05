@@ -4,7 +4,7 @@
 
 ‏⁧الخطوة الجاية: افتح الحل المكتوب في الـ ⁧repo⁩ وقارنه بشغلك:⁩
 
-https://github.com/DevOpsEasyWithSaif/devops-journey
+https://github.com/DevOpsEasyWithSaif/devops-journey/tree/main/linux/lesson-01/lab-01-solution
 
 ‏⁧وكمل مع الدرس 2 على القناة:⁩
 
