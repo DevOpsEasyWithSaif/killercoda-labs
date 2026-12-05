@@ -1,0 +1,19 @@
+{
+  "title": "Linux الدرس 3: الباكجز و find و grep و الـ pipes",
+  "description": "Lab الدرس 3 من كورس DevOps Easy with Saif: تركّب برنامج وتمسحه، وتدوّر على ملفات بـ find، وتدوّر جوه اللوجز بـ grep، وتربط الأوامر بـ pipes. والـ Check بيتأكد من شغلك.",
+  "details": {
+    "intro": { "text": "intro.md", "background": "background.sh", "foreground": "foreground.sh" },
+    "steps": [
+      { "title": "ركّب tree وامسحه", "text": "step1.md", "verify": "verify1.sh" },
+      { "title": "دوّر على الملفات بـ find", "text": "step2.md", "verify": "verify2.sh" },
+      { "title": "عدّ الأخطاء بـ grep", "text": "step3.md", "verify": "verify3.sh" },
+      { "title": "دوّر على login failed بأرقام السطور", "text": "step4.md", "verify": "verify4.sh" },
+      { "title": "اعرف أكتر 3 IP بـ pipe", "text": "step5.md", "verify": "verify5.sh" },
+      { "title": "نظّف ملفات tmp الفاضية", "text": "step6.md", "verify": "verify6.sh" },
+      { "title": "احفظ التقرير بـ tee", "text": "step7.md", "verify": "verify7.sh" },
+      { "title": "اكتب ملف الأوامر", "text": "step8.md", "verify": "verify8.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
