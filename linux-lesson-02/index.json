@@ -1,0 +1,15 @@
+{
+  "title": "Linux الدرس 2: Users وGroups والـ Permissions",
+  "description": "Lab الدرس 2 من كورس DevOps Easy with Saif: فولدر 2770 وuser في الـ team وبرضه مش قادر يكتب. هتفهم ليه (umask 022) وتصلحها.",
+  "details": {
+    "intro": { "text": "intro.md" },
+    "steps": [
+      { "title": "اعمل الـ users والـ group", "text": "step1.md", "verify": "verify1.sh" },
+      { "title": "فولدر مشترك بـ 2770", "text": "step2.md", "verify": "verify2.sh" },
+      { "title": "dev1 يعمل ملف وdev2 يحاول يكتب", "text": "step3.md", "verify": "verify3.sh" },
+      { "title": "صلّح مشكلة الـ umask", "text": "step4.md", "verify": "verify4.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
