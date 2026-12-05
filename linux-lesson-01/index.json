@@ -1,28 +1,28 @@
 {
-  "title": "‏الدرس 1: الـ ⁦Terminal⁩ والـ ⁦Filesystem⁩ في ⁦Linux⁩",
-  "description": "‏مسارات وملفات ونسخ ونقل ومسح من الـ ⁦Terminal⁩، والـ ⁦Check⁩ بيتأكد من كل خطوة. الدرس 1 من كورس ⁦DevOps Easy with Saif⁩",
+  "title": "⁧الدرس 1: الـ ⁦Terminal⁩ والـ ⁦Filesystem⁩ في ⁦Linux⁩⁩",
+  "description": "⁧مسارات وملفات ونسخ ونقل ومسح من الـ ⁦Terminal⁩، والـ ⁦Check⁩ بيتأكد من كل خطوة. الدرس 1 من كورس ⁦DevOps Easy with Saif⁩⁩",
   "details": {
     "intro": {
       "text": "intro.md"
     },
     "steps": [
       {
-        "title": "‏اعمل المسار والملفات",
+        "title": "⁧اعمل المسار والملفات⁩",
         "text": "step1.md",
         "verify": "verify1.sh"
       },
       {
-        "title": "‏اكتب في ⁦notes.txt⁩",
+        "title": "⁧اكتب في ⁦notes.txt⁩⁩",
         "text": "step2.md",
         "verify": "verify2.sh"
       },
       {
-        "title": "‏انسخ الفولدر وغيّر اسم ملف",
+        "title": "⁧انسخ الفولدر وغيّر اسم ملف⁩",
         "text": "step3.md",
         "verify": "verify3.sh"
       },
       {
-        "title": "‏امسح النسخة الاحتياطية",
+        "title": "⁧امسح النسخة الاحتياطية⁩",
         "text": "step4.md",
         "verify": "verify4.sh"
       }
