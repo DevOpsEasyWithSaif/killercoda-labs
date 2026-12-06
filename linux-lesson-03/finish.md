@@ -8,4 +8,4 @@ https://github.com/DevOpsEasyWithSaif/devops-journey
 
 وكمل مع الدرس الجاي على القناة:
 
-https://www.youtube.com/@DevOpsEasyWithSaif
+https://www.youtube.com/@warshet_barmaga
