@@ -18,4 +18,4 @@
 
 ‏⁧الشرح الكامل على القناة:⁩
 
-https://www.youtube.com/@DevOpsEasyWithSaif
+https://www.youtube.com/@warshet_barmaga
