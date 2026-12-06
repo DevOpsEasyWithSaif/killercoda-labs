@@ -1,6 +1,6 @@
 {
   "title": "⁧الدرس 1: الـ ⁦Terminal⁩ والـ ⁦Filesystem⁩ في ⁦Linux⁩⁩",
-  "description": "⁧مسارات وملفات ونسخ ونقل ومسح من الـ ⁦Terminal⁩، والـ ⁦Check⁩ بيتأكد من كل خطوة. الدرس 1 من كورس ⁦DevOps Easy with Saif⁩⁩",
+  "description": "⁧مسارات وملفات ونسخ ونقل ومسح من الـ ⁦Terminal⁩، والـ ⁦Check⁩ بيتأكد من كل خطوة. الدرس 1 من كورس ورشة البرمجة⁩",
   "details": {
     "intro": {
       "text": "intro.md"
