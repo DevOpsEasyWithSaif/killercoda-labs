@@ -8,4 +8,4 @@ https://github.com/DevOpsEasyWithSaif/devops-journey/tree/main/linux/lesson-01/l
 
 ‏⁧وكمل مع الدرس 2 على القناة:⁩
 
-https://www.youtube.com/@DevOpsEasyWithSaif
+https://www.youtube.com/@warshet_barmaga
