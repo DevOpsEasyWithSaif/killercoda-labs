@@ -16,4 +16,4 @@ https://github.com/DevOpsEasyWithSaif/devops-journey/tree/main/linux/lesson-02
 
 ‏⁧كمل على القناة:⁩
 
-https://www.youtube.com/@DevOpsEasyWithSaif
+https://www.youtube.com/@warshet_barmaga
