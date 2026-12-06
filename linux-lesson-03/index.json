@@ -1,6 +1,6 @@
 {
   "title": "Linux الدرس 3: الباكجز و find و grep و الـ pipes",
-  "description": "Lab الدرس 3 من كورس DevOps Easy with Saif: تركّب برنامج وتمسحه، وتدوّر على ملفات بـ find، وتدوّر جوه اللوجز بـ grep، وتربط الأوامر بـ pipes. والـ Check بيتأكد من شغلك.",
+  "description": "Lab الدرس 3 من كورس ورشة البرمجة: تركّب برنامج وتمسحه، وتدوّر على ملفات بـ find، وتدوّر جوه اللوجز بـ grep، وتربط الأوامر بـ pipes. والـ Check بيتأكد من شغلك.",
   "details": {
     "intro": { "text": "intro.md", "background": "background.sh", "foreground": "foreground.sh" },
     "steps": [
